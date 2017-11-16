@@ -1,14 +1,19 @@
-第一步：
+# 第一步
 引入handsontable的js、css文件
 <script data-jsfiddle="common" src="../js/handsontable.full.js"></script>
 <script data-jsfiddle="common" src="../js/languages.min.js"></script>
-<link type="text/css" rel="stylesheet" href="../css/handsontable.full.min.css">
-第2步：创建
+<link type="text/css" rel="stylesheet" href="../css`/handsontable.full.min.css">
+=== === === === === === === 
+# 第2步：创建
 添加一个空的<div>元素，将被转换成电子表格。让我们给这个元素一个“示例”ID。
 <div id="example"></div>
-第3步：初始化
+=== === === === === === 
+# 第3步：初始化
 在下一步中，传递该<div class="example">元素的引用并填充样本数据：
-var data = [
+=== === === === === === 
+<script type="text/javascript">
+    document.addEventListener("DOMContentLoaded", function() {
+    var data = [
  ['项目',  '2017年9月末',  '2016年末(￥)',  '2015年末(￥)','2014年末(￥)'],
  ['货币资金',  56416.54,  51813.60,  39822.35,42469.45],
  ['以公允价值计量且其变动计入当期损益的金融资产',  0, 0 , 0,0],
@@ -25,3 +30,5 @@ data: data,
 rowHeaders: true,
 colHeaders: true
 });
+});
+
